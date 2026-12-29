@@ -1,0 +1,7 @@
+{
+  "name": "typescript-lab-exercises",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "tsc", "start": "node dist/main.js", "dev": "tsc && node dist/main.js", "check": "tsc --noEmit" },
+  "devDependencies": { "@types/node": "^22.10.0", "typescript": "^5.6.3" }
+}

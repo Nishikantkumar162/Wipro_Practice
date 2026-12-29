@@ -1,0 +1,9 @@
+{
+  "name": "nodejs-lab-exercises",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js lab exercises: HTTP server, file system, streams and buffers",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "demo": "node demos.js", "check": "node --check server.js && node --check demos.js" },
+  "engines": { "node": ">=18" }
+}
