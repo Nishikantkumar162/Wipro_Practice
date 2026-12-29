@@ -27,3 +27,23 @@ npm run build      # ng build -> dist/
 | HttpClient to Spring Boot API, loading/error handling, local fallback | `student.service.ts` (catchError fallback), list/detail/dashboard | `/students`, `/dashboard` |
 | Template-driven AND reactive registration forms; required/minLength/email/pattern/min/max validation messages; submit to API | `registration.component.ts` | `/add-student` |
 | Angular Material dashboard: MatToolbar, MatSidenav, MatTable, MatPaginator, MatSort, MatFormField, MatInput, MatButton, MatDialog + CRUD | `header/app/dashboard/student-dialog.component.ts` | `/dashboard` |
+
+## Screenshots (expected outcomes)
+
+Captured by running the application. See also the root [`TEST-RESULTS.md`](../../../TEST-RESULTS.md).
+
+### Home — Header/Footer/Home components and RouterLink navigation
+
+![Home — Header/Footer/Home components and RouterLink navigation](screenshots/13-angular-home.svg)
+
+### Students — list with department filtering, directives and pipes
+
+![Students — list with department filtering, directives and pipes](screenshots/14-angular-students.svg)
+
+### Material Dashboard — MatTable, MatPaginator, MatSort, filter and CRUD
+
+![Material Dashboard — MatTable, MatPaginator, MatSort, filter and CRUD](screenshots/15-angular-dashboard.svg)
+
+### Add Student — template-driven and reactive forms with validation
+
+![Add Student — template-driven and reactive forms with validation](screenshots/16-angular-add-student.svg)

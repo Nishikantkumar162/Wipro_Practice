@@ -44,3 +44,27 @@ in-memory, so the exercise can be demonstrated without a server.
   explicit and flexible, at the cost of callback nesting in JSX.
 - In modern React, custom hooks usually replace both patterns, but HOCs and
   render props remain common in existing codebases (e.g. React Router, Material UI).
+
+## Screenshots (expected outcomes)
+
+Captured by running the application. See also the root [`TEST-RESULTS.md`](../../../TEST-RESULTS.md).
+
+### Home — Welcome component, Header/Footer, routing navigation
+
+![Home — Welcome component, Header/Footer, routing navigation](screenshots/08-react-lab-home.svg)
+
+### Students — StudentList with reusable StudentCard components (props)
+
+![Students — StudentList with reusable StudentCard components (props)](screenshots/09-react-lab-students.svg)
+
+### Exercises — counter, marks calculator, search, useRef, lifecycle, HOC and render props
+
+![Exercises — counter, marks calculator, search, useRef, lifecycle, HOC and render props](screenshots/10-react-lab-exercises.svg)
+
+### Register — controlled and uncontrolled forms with validation
+
+![Register — controlled and uncontrolled forms with validation](screenshots/11-react-lab-register.svg)
+
+### Backend CRUD — API integration with loading/error states and demo fallback
+
+![Backend CRUD — API integration with loading/error states and demo fallback](screenshots/12-react-lab-backend.svg)

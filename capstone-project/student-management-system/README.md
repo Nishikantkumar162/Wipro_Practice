@@ -132,3 +132,35 @@ student-management-system/
 | Kafka (10) | `StudentRegistered` producer in student-service, consumer in notification-service, fire-and-forget publishing |
 | Testing (10) | JUnit 5 + Mockito unit tests (auth, student, result) + MockMvc security test |
 | Documentation & demo | architecture.md (Mermaid + ER), demo-script.md, viva-questions.md, Postman collection, Docker Compose |
+
+## Screenshots (expected outcomes)
+
+Captured by running the application. See also the root [`TEST-RESULTS.md`](../../TEST-RESULTS.md).
+
+### Login page — sign in with admin/faculty/student accounts or Demo Mode
+
+![Login page — sign in with admin/faculty/student accounts or Demo Mode](screenshots/01-capstone-login.svg)
+
+### Dashboard — stat cards for students, faculty, courses, enrollments, departments, notifications
+
+![Dashboard — stat cards for students, faculty, courses, enrollments, departments, notifications](screenshots/02-capstone-dashboard.svg)
+
+### Students — table with search and Add/Edit/Delete (CRUD)
+
+![Students — table with search and Add/Edit/Delete (CRUD)](screenshots/03-capstone-students.svg)
+
+### Courses — course list and student enrollment
+
+![Courses — course list and student enrollment](screenshots/04-capstone-courses.svg)
+
+### Attendance — mark attendance and view percentage summary
+
+![Attendance — mark attendance and view percentage summary](screenshots/05-capstone-attendance.svg)
+
+### Results — internal/external marks with computed total and grade
+
+![Results — internal/external marks with computed total and grade](screenshots/06-capstone-results.svg)
+
+### Notifications — Kafka student-registration events
+
+![Notifications — Kafka student-registration events](screenshots/07-capstone-notifications.svg)
